@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: zen-rosalind-ceb1282304-srv
+  namespace: apps-release
+spec:
+  selector:
+    app: zen-rosalind-ceb1282304
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
